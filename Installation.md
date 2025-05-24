@@ -75,10 +75,10 @@ SLACK_SIGNING_SECRET
 
 If you want to change any of the default app config, provide custom values for the following:
 ```
-SHARED_ADMIN
+MAX_TEAMS
 APP_NAME
 BOT_NAME
-BASE_URL
+WEB_DOMAIN
 FROM_EMAIL
 POINT_TERM
 POINTS_TERM
