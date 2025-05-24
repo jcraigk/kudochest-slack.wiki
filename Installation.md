@@ -106,7 +106,7 @@ You'll want to configure when `WeeklyReport::RecurrentWorker` runs in `config/si
 
 ## Administration
 
-Once the server is running, login and click the "Add to Slack" button. After confirming the installation and being redirected back to the website, you are now the sole administrator of the app. Click your email address in the upper right and select "App Settings". From here you can control various aspects of the user experience.
+Once the server is running, login and click the "Add to Slack" button. After confirming the installation and being redirected back to the website, you are now the sole administrator of the app. Click your email address in the upper right and select "App Settings". From here you can control various aspects of the user experience. Click on "Administration" under "App Settings" to add other administrators.
 &nbsp;  
 &nbsp;
 
