@@ -8,11 +8,9 @@ Setting up KudoChest for your organization requires the following:
 &nbsp;  
 
 
-## Chat App
+## Slack App
 
-First, you'll need to setup the chat client App at their website:
-
-* [[Slack App Setup]]
+First, you'll need to setup the Slack App at the [[Slack API website]].
 &nbsp;
 &nbsp;
 
