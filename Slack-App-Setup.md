@@ -2,7 +2,7 @@ To integrate KudoChest with Slack, first you need a workspace where you have per
 
 ## App Manifest
 
-To speed up app configuration, you can use the [[Slack App Manifest]]. Make sure you replace `<kudochest-host>` with the appropriate value before importing.
+To speed up app configuration, you can use the [[Slack App Manifest]]. Make sure you replace `<<your-domain>>` with the appropriate value before importing.
 
 The following instructions should produce the same result by editing app configuration manually.
 
