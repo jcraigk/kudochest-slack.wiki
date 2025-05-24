@@ -1,4 +1,4 @@
-To integrate KudoChest with Slack, first you need a workspace where you have permission to install apps. You also need a dedicated Slack App, which can be setup by visiting [the Slack website](https://api.slack.com/apps). Click "Create New App" and use the following guide to configure it.
+To integrate KudoChest with Slack, first you need a workspace where you have permission to install apps. You also need a dedicated Slack App, which can be setup by visiting [the Slack API website](https://api.slack.com/apps). Click "Create New App" and use the following guide to configure it.
 
 ## App Manifest
 
