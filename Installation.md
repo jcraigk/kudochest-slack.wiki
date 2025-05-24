@@ -3,7 +3,7 @@
 Setting up KudoChest for your organization requires the following:
 * A Slack workspace where you have permission to install apps
 * A Slack App to act as the chatbot
-* A web server running the Ruby on Rails app (https://github.com/jcraigk/kudochest)
+* A web server running the Ruby on Rails app
 &nbsp;  
 &nbsp;  
 
