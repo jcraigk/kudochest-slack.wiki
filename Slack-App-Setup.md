@@ -51,7 +51,7 @@ To enable the `User ++` context action, enter it with `reply_tip` Callback ID. D
 
 ## Event Subscriptions
 
-Enter the Request URL as `https://<kudochest-host>/hooks/slack/event`.
+Enter the Request URL as `https://<<your-domain>>/hooks/slack/event`.
 
 Slack will send a challenge param and listen for it to be echoed back. Afterward, you may comment out `before_action :verify_challenge_param` in `app/controllers/hooks/slack/base_controller.rb` to save some processing on every Slack callback.
 
@@ -83,7 +83,7 @@ Subscribe to the following Bot Events:
 
 ## Interactivity & Shortcuts
 
-Enter the Request URL as `https://<kudochest-host>/hooks/slack/action`.
+Enter the Request URL as `https://<<your-domain>>/hooks/slack/action`.
 
 <img width="993" alt="interactivity" src="https://user-images.githubusercontent.com/104095/118973979-1dd08500-b927-11eb-9dee-8a1888554cbf.png">
 
@@ -92,8 +92,8 @@ Enter the Request URL as `https://<kudochest-host>/hooks/slack/action`.
 
 Add the following Redirect URLs:
 
-* `https://<kudochest-host>/slack/install_callback`
-* `https://<kudochest-host>/slack/login_callback`
+* `https://<<your-domain>>/slack/install_callback`
+* `https://<<your-domain>>/slack/login_callback`
 
 
 ## Scopes
@@ -124,7 +124,7 @@ Ensure the following OAuth Scopes are enabled:
 
 ## Select Menus
 
-Enter the following Options Load URL: `https://<kudochest-host>/hooks/slack/options`
+Enter the following Options Load URL: `https://<<your-domain>>/hooks/slack/options`
 
 <img width="997" alt="select_menus" src="https://user-images.githubusercontent.com/104095/118974071-3fca0780-b927-11eb-97d4-75b8af6667a1.png">
 
