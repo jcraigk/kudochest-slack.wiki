@@ -73,18 +73,10 @@ dokku proxy:ports-set kudochest http:80:3000 https:443:3000
 ```
 dokku config:set kudochest \
   RAILS_ENV=production \
-  RAILS_SECRET_KEY_BASE=<secret-key-base> \
   ASSET_HOST=https://<kudochest-host> \
   WEB_DOMAIN=<kudochest-host>
 ```
-
-Make sure the following variables are set if integrating with Discord.
-
-```
-DISCORD_LISTENER_STARTUP_DELAY=15
-DOKKU_WAIT_TO_RETIRE=10
-```
-&nbsp;  
+&nbsp;
 
 
 8. Use the [Dokku Postgres Plugin](https://github.com/dokku/dokku-postgres) to create and link the database. You should schedule a daily S3 backup so your users never lose kudos even in case of failures. When the database gets linked to the app, the `DATABASE_URL` environment variable gets set automatically.
@@ -123,7 +115,7 @@ dokku letsencrypt:auto-renew
 &nbsp;  
 
 
-11. The `Procfile` in the root of the repo controls what processes get run by Dokku. If you do not need Discord integration, remove `listener: bin/discord_listener` and git add / git commit. You may also want to tweak details of the `CHECKS` and `DOKKU_SCALE` files. By default, one web process and one worker process will be run. See [Dokku Process Management](https://dokku.com/docs/processes/process-management/) for help.
+11. The `Procfile` in the root of the repo controls what processes get run by Dokku (as well as `foreman` locally). By default, one web process and one worker process will be run. See [Dokku Process Management](https://dokku.com/docs/processes/process-management/) for help.
 &nbsp;  
 &nbsp;  
 
