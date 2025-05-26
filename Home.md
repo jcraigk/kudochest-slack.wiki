@@ -7,11 +7,7 @@
 
 KudoChest allows users within a Slack workspace to give each other points that accrue over time. A point represents a token of appreciation or recognition for a job well done. Users can view their profile, browse history, and access leaderboards on the web or within the chat client. App settings and moderation tools are provided via web UI.
 
-* [[Features]]
-* [[Screenshots]]
-&nbsp;  
-&nbsp;   
-
+* [[Features]] 
 
 
 ## Setup
