@@ -12,8 +12,7 @@ KudoChest allows users within a Slack workspace to give each other points that a
 
 ## Setup
 
-* [[Installation]]
+* [[Server/App Installation]]
 * [[DigitalOcean Dokku Deploy]]
-* [[Slack App Setup]]
 &nbsp;  
 &nbsp;  
