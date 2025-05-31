@@ -41,14 +41,6 @@ Ensure "Home Tab" is disabled. Enable "Message Tab" and allow users to send Slas
 <img width="609" alt="show_tabs" src="https://user-images.githubusercontent.com/104095/118979732-a3573380-b92d-11eb-9479-a55f8d6dfb61.png">
 
 
-## Shortcuts
-
-To enable the `User ++` context action, enter it with `reply_tip` Callback ID. Description should be `Give a kudo to the author of the message`.
-
-<img width="611" alt="shortcuts" src="https://user-images.githubusercontent.com/104095/118979995-e5807500-b92d-11eb-8bca-283bb695b683.png">
-<img width="1059" alt="shortcuts2" src="https://user-images.githubusercontent.com/104095/118980260-2a0c1080-b92e-11eb-904b-e8d2624263ec.png">
-
-
 ## Event Subscriptions
 
 Enter the Request URL as `https://<<your-domain>>/hooks/slack/event`.
