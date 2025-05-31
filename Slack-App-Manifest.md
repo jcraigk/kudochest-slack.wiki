@@ -12,18 +12,10 @@ The following app manifest may be used to speed up Slack App configuration. Note
             "display_name": "KudoChest",
             "always_online": true
         },
-        "shortcuts": [
-            {
-                "name": "User ++",
-                "type": "message",
-                "callback_id": "reply_tip",
-                "description": "Give 1 kudo to the author of the message"
-            }
-        ],
         "slash_commands": [
             {
                 "command": "/kudos",
-                "url": "https://<<your-domain>>/hooks/slack/command",
+                "url": "https://<your-domain>/hooks/slack/command",
                 "description": "Interact with KudoBot",
                 "usage_hint": "[help]",
                 "should_escape": true
@@ -32,8 +24,8 @@ The following app manifest may be used to speed up Slack App configuration. Note
     },
     "oauth_config": {
         "redirect_urls": [
-            "https://<<your-domain>>/slack/install_callback",
-            "https://<<your-domain>>/slack/login_callback"
+            "https://<your-domain>/slack/install_callback",
+            "https://<your-domain>/slack/login_callback"
         ],
         "scopes": {
             "bot": [
@@ -61,9 +53,10 @@ The following app manifest may be used to speed up Slack App configuration. Note
     },
     "settings": {
         "event_subscriptions": {
-            "request_url": "https://<<your-domain>>/hooks/slack/event",
+            "request_url": "https://<your-domain>/hooks/slack/event",
             "bot_events": [
                 "app_home_opened",
+                "app_uninstalled",
                 "channel_archive",
                 "channel_created",
                 "channel_deleted",
@@ -85,8 +78,8 @@ The following app manifest may be used to speed up Slack App configuration. Note
         },
         "interactivity": {
             "is_enabled": true,
-            "request_url": "https://<<your-domain>>/hooks/slack/action",
-            "message_menu_options_url": "https://<<your-domain>>/hooks/slack/options"
+            "request_url": "https://<your-domain>/hooks/slack/action",
+            "message_menu_options_url": "https://<your-domain>/hooks/slack/options"
         },
         "org_deploy_enabled": false,
         "socket_mode_enabled": false,
