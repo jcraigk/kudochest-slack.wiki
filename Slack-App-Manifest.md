@@ -1,4 +1,4 @@
-The following app manifest may be used to speed up Slack App configuration. Note the <<your-domain>> snippets indicating where you must provide your own value.
+The following app manifest may be used to speed up Slack App configuration. Note the <<your-domain>> snippets indicating where you must provide your own value. Feel free to rename the bot name, description, and color to match your company's branding as well as upload your own bot image. Be sure to update the `APP_NAME` and `BOT_NAME` env vars to match in the Rails app.
 
 ```
 {
