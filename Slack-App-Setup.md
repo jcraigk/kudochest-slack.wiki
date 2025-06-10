@@ -1,5 +1,7 @@
 To integrate KudoChest with Slack, first you need a workspace where you have permission to install apps. You also need a dedicated Slack App, which can be setup by visiting the [Slack API website](https://api.slack.com/apps). Click "Create New App" and use the following guide to configure it.
 
+You can name your app whatever you want. Just make sure you set the `CUSTOM_APP_NAME` env var in the Rails app.
+
 ## App Manifest
 
 To speed up app configuration, you can use the [[Slack App Manifest]]. Make sure you replace `<<your-domain>>` with the appropriate value before importing.
