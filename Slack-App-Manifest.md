@@ -16,7 +16,7 @@ The following app manifest may be used to speed up Slack App configuration. Note
             {
                 "command": "/kudos",
                 "url": "https://<your-domain>/hooks/slack/command",
-                "description": "Interact with KudoBot",
+                "description": "Interact with KudoChest",
                 "usage_hint": "[help]",
                 "should_escape": true
             }
