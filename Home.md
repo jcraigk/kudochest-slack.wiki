@@ -8,6 +8,14 @@
 KudoChest allows users within a Slack workspace to give each other points that accrue over time. A point represents a token of appreciation or recognition for a job well done. Users can view their profile, browse history, and access leaderboards on the web or within the chat client. App settings and moderation tools are provided via web UI.
 
 
+## Setup
+
+* [[Installation]]
+* [[DigitalOcean Dokku Deploy]]
+&nbsp;  
+&nbsp;  
+
+
 ## Features
 
 Watch the video below to get a feel for the basic features of the app.
@@ -44,11 +52,3 @@ Watch the video below to get a feel for the basic features of the app.
 * Control precise points increment (hundredths, tenths, whole points, etc)
 * Topics (types of points) to promote organizational values
 * Import or export data using CSV files
-
-
-## Setup
-
-* [[Installation]]
-* [[DigitalOcean Dokku Deploy]]
-&nbsp;  
-&nbsp;  
