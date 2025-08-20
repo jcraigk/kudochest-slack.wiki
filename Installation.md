@@ -80,7 +80,6 @@ If you want to change any of the default app config, provide custom values for t
 MAX_TEAMS
 APP_NAME
 BOT_NAME
-WEB_DOMAIN
 FROM_EMAIL
 POINT_TERM
 POINTS_TERM
