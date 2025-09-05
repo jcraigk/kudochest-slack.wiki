@@ -60,6 +60,7 @@ ASSET_HOST
 STMP config must be provided to enable email-based login, password reset, and weekly reports. You may use an external service such as [SendGrid](https://sendgrid.com/) or you may provide your own SMTP server.
 
 ```
+ENABLE_EMAIL=[true|false] (default false)
 SMTP_ADDRESS
 SMTP_DOMAIN
 SMTP_PASSWORD
